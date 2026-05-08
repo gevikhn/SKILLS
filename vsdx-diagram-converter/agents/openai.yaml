@@ -1,0 +1,7 @@
+interface:
+  display_name: "VSDX Diagram Converter"
+  short_description: "Convert images and Mermaid into editable Visio VSDX"
+  default_prompt: "Use $vsdx-diagram-converter to convert this image or Mermaid diagram into an editable .vsdx file."
+
+policy:
+  allow_implicit_invocation: true
