@@ -1,0 +1,20 @@
+{
+  "name": "gevikhn-skills",
+  "interface": {
+    "displayName": "Gevikhn Skills"
+  },
+  "plugins": [
+    {
+      "name": "gevikhn-skills",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

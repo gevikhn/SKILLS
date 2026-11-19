@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT-6.2 Astra 提示词评审"
+  short_description: "按 Astra 指南评审和改写提示词，保留硬性要求，必要时与你确认关键取舍"
+  default_prompt: "用 $astra-prompt-review 评审并改写下面的提示词。若有影响成稿的关键取舍，请先问我。"

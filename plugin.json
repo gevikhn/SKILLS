@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "gevikhn-skills",
+  "version": "1.0.0",
+  "description": "Tools for refining prompts, handling GitHub pull request review threads, and converting diagrams to editable Visio files.",
+  "author": {
+    "name": "gevikhn"
+  },
+  "repository": "https://github.com/gevikhn/SKILLS",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Gevikhn Skills",
+        "shortDescription": "Prompt review, GitHub PR review threads, and Visio diagram conversion",
+        "developerName": "gevikhn",
+        "category": "Developer Tools"
+      }
+    }
+  }
+}
